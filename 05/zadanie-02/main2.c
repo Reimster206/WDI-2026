@@ -8,7 +8,7 @@ int main()
     scanf("%d",&liczba);
     char ciag[12], nowy[12];
     while(liczba>0){
-        ciag[i]='0'+liczba%10;
+        ciag[i]=(char)liczba%10;
         liczba=liczba/10;
         i++;
     };
